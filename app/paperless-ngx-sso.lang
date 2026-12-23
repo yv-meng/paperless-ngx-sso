@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: Paperless-ngx 的 TOS 认证网关、访问审计与 webhook 事件入口；把文档/标签/通信方/任务/分享/邮件事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: Paperless-ngx 的 TOS 认证网关、访问审计与 webhook 事件入口；把文档/标签/通信方/任务/分享/邮件事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: Paperless-ngx 的 TOS 认证网关、访问审计与 webhook 事件入口；把文档/标签/通信方/任务/分享/邮件事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: Paperless-ngx 的 TOS 认证网关、访问审计与 webhook 事件入口；把文档/标签/通信方/任务/分享/邮件事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Paperless Document Hub"
+auth = "Awa"
+descript = "Paperless Document Hub: TOS-authenticated gateway, access audit and webhook event bridge for Paperless-ngx. Normalizes document, tag, correspondent, task, share and mail events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/paperless-ngx-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
