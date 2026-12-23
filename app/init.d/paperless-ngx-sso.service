@@ -1,0 +1,22 @@
+[Unit]
+Description=Paperless Document Hub
+After=network.target
+
+[Service]
+Type=simple
+User=paperless-ngx-sso
+Group=paperless-ngx-sso
+ExecStart=/usr/local/paperless-ngx-sso/bin/paperless-ngx-sso
+Environment=DATA_DIR=/usr/local/paperless-ngx-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/paperless-ngx-sso/data /usr/local/paperless-ngx-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
