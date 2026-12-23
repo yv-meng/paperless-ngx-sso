@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/paperless-ngx-sso/bin/gateway_server.py --app paperless-ngx-sso --adapter paperless
